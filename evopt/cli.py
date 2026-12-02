@@ -5,15 +5,13 @@ import argparse
 import json
 from pathlib import Path
 
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import numpy as np  # noqa: E402
+import matplotlib.pyplot as plt
+import numpy as np
 
-from . import config  # noqa: E402
-from .data import load_sessions  # noqa: E402
-from .forecast import backtest, daily_demand, score  # noqa: E402
-from .simulate import simulate, summarize  # noqa: E402
+from . import config
+from .data import load_sessions
+from .forecast import backtest, daily_demand, score
+from .simulate import simulate, summarize
 
 
 def avg_profile(results, attr: str) -> np.ndarray:
@@ -26,6 +24,7 @@ def avg_profile(results, attr: str) -> np.ndarray:
 
 
 def main() -> None:
+    plt.switch_backend("Agg")  # draw charts to files, no window needed
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
     ap.add_argument("--days", type=int, default=config.SIM_DAYS)
