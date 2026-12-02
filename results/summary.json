@@ -1,0 +1,90 @@
+{
+  "cleaning": {
+    "rows_in": 9999,
+    "rows_kept": 9697
+  },
+  "forecast": {
+    "seasonal_naive": {
+      "mae_kwh": 43.7,
+      "wape_pct": 24.98
+    },
+    "gbm": {
+      "mae_kwh": 34.48,
+      "wape_pct": 19.71
+    }
+  },
+  "optimization": [
+    {
+      "peak_weight": 0.0,
+      "days": 365,
+      "sessions": 7420,
+      "energy_kwh": 50461.3,
+      "cost_baseline_usd": 16360.74,
+      "cost_optimized_usd": 15344.27,
+      "cost_saved_pct": 6.21,
+      "avg_daily_peak_baseline_kw": 19.19,
+      "avg_daily_peak_optimized_kw": 21.71,
+      "peak_change_pct": 13.1
+    },
+    {
+      "peak_weight": 0.25,
+      "days": 365,
+      "sessions": 7420,
+      "energy_kwh": 50461.3,
+      "cost_baseline_usd": 16360.74,
+      "cost_optimized_usd": 15411.71,
+      "cost_saved_pct": 5.8,
+      "avg_daily_peak_baseline_kw": 19.19,
+      "avg_daily_peak_optimized_kw": 11.3,
+      "peak_change_pct": -41.14
+    },
+    {
+      "peak_weight": 0.5,
+      "days": 365,
+      "sessions": 7420,
+      "energy_kwh": 50461.3,
+      "cost_baseline_usd": 16360.74,
+      "cost_optimized_usd": 15478.35,
+      "cost_saved_pct": 5.39,
+      "avg_daily_peak_baseline_kw": 19.19,
+      "avg_daily_peak_optimized_kw": 10.76,
+      "peak_change_pct": -43.92
+    },
+    {
+      "peak_weight": 1.0,
+      "days": 365,
+      "sessions": 7420,
+      "energy_kwh": 50461.3,
+      "cost_baseline_usd": 16360.74,
+      "cost_optimized_usd": 15631.75,
+      "cost_saved_pct": 4.46,
+      "avg_daily_peak_baseline_kw": 19.19,
+      "avg_daily_peak_optimized_kw": 10.09,
+      "peak_change_pct": -47.46
+    },
+    {
+      "peak_weight": 2.0,
+      "days": 365,
+      "sessions": 7420,
+      "energy_kwh": 50461.3,
+      "cost_baseline_usd": 16360.74,
+      "cost_optimized_usd": 15902.74,
+      "cost_saved_pct": 2.8,
+      "avg_daily_peak_baseline_kw": 19.19,
+      "avg_daily_peak_optimized_kw": 9.56,
+      "peak_change_pct": -50.17
+    },
+    {
+      "peak_weight": 5.0,
+      "days": 365,
+      "sessions": 7420,
+      "energy_kwh": 50461.3,
+      "cost_baseline_usd": 16360.74,
+      "cost_optimized_usd": 15903.84,
+      "cost_saved_pct": 2.79,
+      "avg_daily_peak_baseline_kw": 19.19,
+      "avg_daily_peak_optimized_kw": 9.56,
+      "peak_change_pct": -50.18
+    }
+  ]
+}
